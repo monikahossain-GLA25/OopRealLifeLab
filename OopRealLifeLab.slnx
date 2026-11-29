@@ -1,5 +1,8 @@
 <Solution>
+  <Project Path="Admin and SalesPerson — Inheritance/Admin and SalesPerson — Inheritance.csproj" Id="e2b01b59-3375-41a3-9e70-f53bf861d769" />
   <Project Path="BankAccount (Encapsulation)/BankAccount (Encapsulation)..csproj" />
+  <Project Path="Cash and Card Payment — Abstraction and Polymorphism/Cash and Card Payment — Abstraction and Polymorphism.csproj" Id="61736e27-df1e-4aca-b0bb-6d543de04bd6" />
+  <Project Path="Customer Registration — Constructor Overloading and Chaining/Customer Registration — Constructor Overloading and Chaining.csproj" Id="ca980559-0341-4e27-bb2d-aec471386196" />
   <Project Path="OopRealLifeLab.csproj" />
   <Project Path="ProductCatalog/ProductCatalog.csproj" />
   <Project Path="Vehcile/Salary.csproj" />
